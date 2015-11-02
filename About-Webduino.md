@@ -56,6 +56,6 @@ Webduino is not a Arduino competitor. The goal of Webduino is providing a whole 
 
 ##Catalogue
 
-![Webduino DM 1](http://webduinoio.github.io/about-webduino/img/Webduino-DM-01.jpg)
+[![Webduino DM 1](http://webduinoio.github.io/about-webduino/img/Webduino-DM-01.jpg)](http://webduinoio.github.io/about-webduino/img/Webduino-DM-01.jpg)
 
-![Webduino DM 2](http://webduinoio.github.io/about-webduino/img/Webduino-DM-02.jpg)
+[![Webduino DM 2](http://webduinoio.github.io/about-webduino/img/Webduino-DM-02.jpg)](http://webduinoio.github.io/about-webduino/img/Webduino-DM-01.jpg)
